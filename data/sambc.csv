@@ -1,0 +1,46 @@
+Month,Level,Name,Channel,PO_Qty,Fulfilled_Qty,Fulfilment_Pct,Short_Reason,Remarks
+Oct-26,Account,Apollo,MR,,,73,Stock shortage at DC,Sample reason
+Oct-26,Account,Blinkit,Blinkit,,,80,Appointment slot not available,Sample reason
+Oct-26,Account,First CRY,Other Ecom,,,98,,
+Oct-26,Account,Citymall,Other Ecom,,,68,Price mismatch on PO,Sample reason
+Oct-26,Account,Innovative retail,Other Ecom,,,92,,
+Oct-26,Account,Nykaa B2B,Other Ecom,,,42,Stock shortage at DC,Sample reason
+Oct-26,Account,Reliance Retail Limited,MR,,,82,PO received late,Sample reason
+Oct-26,Account,Vishal,MR,,,97,,
+Oct-26,Account,1mg,Other Ecom,,,90,Shelf-life / expiry norms,Sample reason
+Oct-26,Account,Lulu Hypermarket,MR,,,93,,
+Oct-26,Account,Carrefour,MR,,,74,Transport delay,Sample reason
+Oct-26,Channel,MR,MR,,,77,,
+Oct-26,Channel,Blinkit,Blinkit,,,80,,
+Oct-26,Channel,Other Ecom,Other Ecom,,,83,,
+Oct-26,Total,Grand Total,,,,79,,
+Nov-26,Account,Apollo,MR,,,75,Stock shortage at DC,Sample reason
+Nov-26,Account,Blinkit,Blinkit,,,82,Appointment slot not available,Sample reason
+Nov-26,Account,First CRY,Other Ecom,,,100,,
+Nov-26,Account,Citymall,Other Ecom,,,70,Price mismatch on PO,Sample reason
+Nov-26,Account,Innovative retail,Other Ecom,,,94,,
+Nov-26,Account,Nykaa B2B,Other Ecom,,,44,Stock shortage at DC,Sample reason
+Nov-26,Account,Reliance Retail Limited,MR,,,84,PO received late,Sample reason
+Nov-26,Account,Vishal,MR,,,99,,
+Nov-26,Account,1mg,Other Ecom,,,92,,
+Nov-26,Account,Lulu Hypermarket,MR,,,95,,
+Nov-26,Account,Carrefour,MR,,,76,Transport delay,Sample reason
+Nov-26,Channel,MR,MR,,,79,,
+Nov-26,Channel,Blinkit,Blinkit,,,82,,
+Nov-26,Channel,Other Ecom,Other Ecom,,,85,,
+Nov-26,Total,Grand Total,,,,81,,
+Dec-26,Account,Apollo,MR,,,85,Stock shortage at DC,Sample reason
+Dec-26,Account,Blinkit,Blinkit,,,92,,
+Dec-26,Account,First CRY,Other Ecom,,,100,,
+Dec-26,Account,Citymall,Other Ecom,,,80,Price mismatch on PO,Sample reason
+Dec-26,Account,Innovative retail,Other Ecom,,,104,,
+Dec-26,Account,Nykaa B2B,Other Ecom,,,54,Stock shortage at DC,Sample reason
+Dec-26,Account,Reliance Retail Limited,MR,,,94,,
+Dec-26,Account,Vishal,MR,,,109,,
+Dec-26,Account,1mg,Other Ecom,,,102,,
+Dec-26,Account,Lulu Hypermarket,MR,,,105,,
+Dec-26,Account,Carrefour,MR,,,86,Transport delay,Sample reason
+Dec-26,Channel,MR,MR,,,89,,
+Dec-26,Channel,Blinkit,Blinkit,,,92,,
+Dec-26,Channel,Other Ecom,Other Ecom,,,95,,
+Dec-26,Total,Grand Total,,,,91,,

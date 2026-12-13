@@ -1,0 +1,566 @@
+{
+ "note": "Nov-26 = actuals from developer brief. Oct-26/Dec-26 customer %, Vishal/First CRY/Lulu Nov % and trucks = sample.",
+ "asOf": {
+  "2026-11": "2026-11-30T10:00:00"
+ },
+ "months": {
+  "2026-10": {
+   "sample": true,
+   "customers": [
+    {
+     "name": "Apollo",
+     "channel": "MR",
+     "pct": 73
+    },
+    {
+     "name": "Blinkit",
+     "channel": "Blinkit",
+     "pct": 80
+    },
+    {
+     "name": "First CRY",
+     "channel": "Other E-com",
+     "pct": 98
+    },
+    {
+     "name": "Citymall",
+     "channel": "MR",
+     "pct": 68
+    },
+    {
+     "name": "Innovative Retail",
+     "channel": "Other E-com",
+     "pct": 92
+    },
+    {
+     "name": "Nykaa B2B",
+     "channel": "Other E-com",
+     "pct": 42
+    },
+    {
+     "name": "Reliance Retail",
+     "channel": "MR",
+     "pct": 82
+    },
+    {
+     "name": "Vishal",
+     "channel": "MR",
+     "pct": 97
+    },
+    {
+     "name": "1mg",
+     "channel": "Other E-com",
+     "pct": 90
+    },
+    {
+     "name": "Lulu Hypermarket",
+     "channel": "MR",
+     "pct": 93
+    },
+    {
+     "name": "Hypermax Carrefour",
+     "channel": "MR",
+     "pct": 74
+    }
+   ],
+   "channels": {
+    "MR": 77,
+    "Blinkit": 80,
+    "Other E-com": 83
+   },
+   "total": 79
+  },
+  "2026-11": {
+   "sample": false,
+   "customers": [
+    {
+     "name": "Apollo",
+     "channel": "MR",
+     "po": 43347,
+     "sup": 32602
+    },
+    {
+     "name": "Blinkit",
+     "channel": "Blinkit",
+     "po": 185147,
+     "sup": 150924
+    },
+    {
+     "name": "First CRY",
+     "channel": "Other E-com",
+     "pct": 100,
+     "note": "95%+ (qty not in brief)"
+    },
+    {
+     "name": "Citymall",
+     "channel": "MR",
+     "po": 1311,
+     "sup": 919
+    },
+    {
+     "name": "Innovative Retail",
+     "channel": "Other E-com",
+     "po": 10197,
+     "sup": 9581
+    },
+    {
+     "name": "Nykaa B2B",
+     "channel": "Other E-com",
+     "po": 3066,
+     "sup": 1343
+    },
+    {
+     "name": "Reliance Retail",
+     "channel": "MR",
+     "po": 16480,
+     "sup": 13845
+    },
+    {
+     "name": "Vishal",
+     "channel": "MR",
+     "pct": 99,
+     "note": "95%+ (qty not in brief)"
+    },
+    {
+     "name": "1mg",
+     "channel": "Other E-com",
+     "po": 1563,
+     "sup": 1444
+    },
+    {
+     "name": "Lulu Hypermarket",
+     "channel": "MR",
+     "pct": 95,
+     "note": "95%+ (qty not in brief)"
+    },
+    {
+     "name": "Hypermax Carrefour",
+     "channel": "MR",
+     "po": 6811,
+     "sup": 5208
+    }
+   ],
+   "channels": {
+    "MR": 78.8,
+    "Blinkit": 81.5,
+    "Other E-com": 84.9
+   },
+   "total": 81.0,
+   "kpis": {
+    "ordered": 274126,
+    "supplied": 222027,
+    "openValue": 21400000,
+    "openLines": 1093,
+    "noAllocValue": 12100000,
+    "noAllocLines": 324,
+    "pos": 161,
+    "lines": 4463
+   },
+   "reasons": [
+    {
+     "channel": "Blinkit",
+     "reason": "Open PO",
+     "units": 70827
+    },
+    {
+     "channel": "Blinkit",
+     "reason": "Allocation issue",
+     "units": 24357
+    },
+    {
+     "channel": "Blinkit",
+     "reason": "Conversion delay",
+     "units": 4039
+    },
+    {
+     "channel": "Blinkit",
+     "reason": "AO Exclusive",
+     "units": 2600
+    },
+    {
+     "channel": "Blinkit",
+     "reason": "OOS",
+     "units": 1250
+    },
+    {
+     "channel": "Blinkit",
+     "reason": "In-transit delay",
+     "units": 1046
+    },
+    {
+     "channel": "Blinkit",
+     "reason": "Other",
+     "units": 729
+    },
+    {
+     "channel": "MR",
+     "reason": "Allocation issue",
+     "units": 5640
+    },
+    {
+     "channel": "MR",
+     "reason": "Demand spike",
+     "units": 4354
+    },
+    {
+     "channel": "MR",
+     "reason": "Open PO",
+     "units": 3530
+    },
+    {
+     "channel": "MR",
+     "reason": "Conversion delay",
+     "units": 2374
+    },
+    {
+     "channel": "MR",
+     "reason": "OOS",
+     "units": 1498
+    },
+    {
+     "channel": "MR",
+     "reason": "AO Exclusive",
+     "units": 640
+    },
+    {
+     "channel": "MR",
+     "reason": "Other",
+     "units": 979
+    },
+    {
+     "channel": "Other E-com",
+     "reason": "Open PO",
+     "units": 11075
+    },
+    {
+     "channel": "Other E-com",
+     "reason": "Conversion delay",
+     "units": 747
+    },
+    {
+     "channel": "Other E-com",
+     "reason": "Allocation issue",
+     "units": 382
+    },
+    {
+     "channel": "Other E-com",
+     "reason": "AO Exclusive",
+     "units": 354
+    },
+    {
+     "channel": "Other E-com",
+     "reason": "In-transit delay",
+     "units": 201
+    },
+    {
+     "channel": "Other E-com",
+     "reason": "Margin issue",
+     "units": 120
+    },
+    {
+     "channel": "Other E-com",
+     "reason": "Other",
+     "units": 129
+    }
+   ],
+   "categories": [
+    {
+     "category": "Health",
+     "subbrand": "VVR",
+     "po": 18011,
+     "sup": 10999
+    },
+    {
+     "category": "B&R",
+     "subbrand": "Venus",
+     "po": 12501,
+     "sup": 5906
+    },
+    {
+     "category": "Laundry",
+     "subbrand": "Ariel | Ariel Liquid",
+     "po": 15295,
+     "sup": 9401
+    },
+    {
+     "category": "Fem Care",
+     "subbrand": "Choice Ultra",
+     "po": 12159,
+     "sup": 6695
+    },
+    {
+     "category": "Laundry",
+     "subbrand": "Tide | Tide Trial Bags",
+     "po": 21928,
+     "sup": 17685
+    },
+    {
+     "category": "Fem Care",
+     "subbrand": "Ultra ON+",
+     "po": 20518,
+     "sup": 16729
+    },
+    {
+     "category": "Baby Care",
+     "subbrand": "Pampers Others",
+     "po": 17819,
+     "sup": 14734
+    },
+    {
+     "category": "Baby Care",
+     "subbrand": "ML Big Packs",
+     "po": 10505,
+     "sup": 8441
+    }
+   ],
+   "categorySummary": {
+    "cfr": 81.7,
+    "below90": 20,
+    "total": 41
+   },
+   "openPOs": [
+    {
+     "po": "2576310100037",
+     "customer": "Blinkit",
+     "channel": "Blinkit",
+     "lines": 88,
+     "openQty": 11178,
+     "value": 4820000,
+     "expiry": "2026-11-13T00:00:00"
+    },
+    {
+     "po": "1724010078080",
+     "customer": "Blinkit",
+     "channel": "Blinkit",
+     "lines": 76,
+     "openQty": 5850,
+     "value": 2620000,
+     "expiry": "2026-11-13T00:00:00"
+    },
+    {
+     "po": "2867410127303",
+     "customer": "Blinkit",
+     "channel": "Blinkit",
+     "lines": 37,
+     "openQty": 2140,
+     "value": 1080000,
+     "expiry": "2026-11-12T00:00:00"
+    },
+    {
+     "po": "2867410127710",
+     "customer": "Blinkit",
+     "channel": "Blinkit",
+     "lines": 58,
+     "openQty": 4042,
+     "value": 1000000,
+     "expiry": "2026-11-13T00:00:00"
+    },
+    {
+     "po": "2867410127003",
+     "customer": "Blinkit",
+     "channel": "Blinkit",
+     "lines": 70,
+     "openQty": 3853,
+     "value": 930000,
+     "expiry": "2026-11-12T00:00:00"
+    },
+    {
+     "po": "9202836499",
+     "customer": "Reliance Retail",
+     "channel": "MR",
+     "lines": 31,
+     "openQty": 1554,
+     "value": 740000,
+     "expiry": "2026-11-23T00:00:00"
+    }
+   ],
+   "openSummary": {
+    "open": 41,
+    "openValue": 21400000,
+    "expired": 40,
+    "expiredValue": 20900000,
+    "live": 1,
+    "liveValue": 510000
+   }
+  },
+  "2026-12": {
+   "sample": true,
+   "customers": [
+    {
+     "name": "Apollo",
+     "channel": "MR",
+     "pct": 85
+    },
+    {
+     "name": "Blinkit",
+     "channel": "Blinkit",
+     "pct": 92
+    },
+    {
+     "name": "First CRY",
+     "channel": "Other E-com",
+     "pct": 100
+    },
+    {
+     "name": "Citymall",
+     "channel": "MR",
+     "pct": 80
+    },
+    {
+     "name": "Innovative Retail",
+     "channel": "Other E-com",
+     "pct": 104
+    },
+    {
+     "name": "Nykaa B2B",
+     "channel": "Other E-com",
+     "pct": 54
+    },
+    {
+     "name": "Reliance Retail",
+     "channel": "MR",
+     "pct": 94
+    },
+    {
+     "name": "Vishal",
+     "channel": "MR",
+     "pct": 109
+    },
+    {
+     "name": "1mg",
+     "channel": "Other E-com",
+     "pct": 102
+    },
+    {
+     "name": "Lulu Hypermarket",
+     "channel": "MR",
+     "pct": 105
+    },
+    {
+     "name": "Hypermax Carrefour",
+     "channel": "MR",
+     "pct": 86
+    }
+   ],
+   "channels": {
+    "MR": 89,
+    "Blinkit": 92,
+    "Other E-com": 95
+   },
+   "total": 91
+  }
+ },
+ "trucks": {
+  "sample": true,
+  "rows": [
+   {
+    "truck": "Truck 01",
+    "hub": "E-com",
+    "customer": "Blinkit",
+    "dock": "Dock 1",
+    "person": "",
+    "slot": "19:05",
+    "status": "DISPATCHED"
+   },
+   {
+    "truck": "Truck 02",
+    "hub": "E-com",
+    "customer": "Blinkit",
+    "dock": "Dock 2",
+    "person": "",
+    "slot": "19:20",
+    "status": "LOADED"
+   },
+   {
+    "truck": "Truck 03",
+    "hub": "MR",
+    "customer": "Reliance Retail",
+    "dock": "Dock 3",
+    "person": "",
+    "slot": "19:40",
+    "status": "LOADING"
+   },
+   {
+    "truck": "Truck 04",
+    "hub": "MR",
+    "customer": "Apollo",
+    "dock": "Dock 4",
+    "person": "",
+    "slot": "19:55",
+    "status": "LOADING"
+   },
+   {
+    "truck": "Truck 05",
+    "hub": "E-com",
+    "customer": "Innovative Retail",
+    "dock": "Dock 2",
+    "person": "",
+    "slot": "20:30",
+    "status": "WAITING"
+   },
+   {
+    "truck": "Truck 06",
+    "hub": "MR",
+    "customer": "Hypermax Carrefour",
+    "dock": "Dock 1",
+    "person": "",
+    "slot": "21:00",
+    "status": "WAITING"
+   },
+   {
+    "truck": "Truck 07",
+    "hub": "E-com",
+    "customer": "Blinkit",
+    "dock": "Dock 3",
+    "person": "",
+    "slot": "19:10",
+    "status": "DISPATCHED"
+   },
+   {
+    "truck": "Truck 08",
+    "hub": "MR",
+    "customer": "Vishal",
+    "dock": "Dock 4",
+    "person": "",
+    "slot": "19:25",
+    "status": "DISPATCHED"
+   },
+   {
+    "truck": "Truck 09",
+    "hub": "E-com",
+    "customer": "Nykaa B2B",
+    "dock": "Dock 1",
+    "person": "",
+    "slot": "19:35",
+    "status": "LOADED"
+   },
+   {
+    "truck": "Truck 10",
+    "hub": "MR",
+    "customer": "Lulu Hypermarket",
+    "dock": "Dock 2",
+    "person": "",
+    "slot": "19:50",
+    "status": "LOADING"
+   },
+   {
+    "truck": "Truck 11",
+    "hub": "E-com",
+    "customer": "1mg",
+    "dock": "Dock 3",
+    "person": "",
+    "slot": "21:15",
+    "status": "WAITING"
+   },
+   {
+    "truck": "Truck 12",
+    "hub": "MR",
+    "customer": "Citymall",
+    "dock": "Dock 4",
+    "person": "",
+    "slot": "21:30",
+    "status": "WAITING"
+   }
+  ]
+ }
+}

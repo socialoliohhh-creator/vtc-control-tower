@@ -1,23 +1,25 @@
-# VTC Control Tower – SAMBC % / PO Fulfilment Dashboard
+# VTC Command Center – MR + E-com Fill Rate (SAMBC)
 
-TV-style dashboard tracking PO fulfilment (SAMBC %) **account-wise** and **channel-wise** (MR, Blinkit, Other Ecom), month on month, with reasons for short PO fulfilment.
+One TV screen that shows where VTC loses fill rate. Target: **SAMBC ≥ 95%** (green ≥ 95, amber 90–95, red < 90).
 
-**Live:** https://OWNER.github.io/vtc-control-tower/
+## Pages (rotate every 30 s in TV mode)
+1. **Summary** – SAMBC, units short, open PO value, P&G no-allocation, POs expiring in 48 h; channel vs 95%, worst customers, why we lost units; expiring-PO ticker
+2. **Channel** – MR / Blinkit / Other E-com, 3-month trend vs 95% (tap a channel → its customers)
+3. **Customers** – worst first with PO qty, supplied, short (tap a customer → its loss reasons)
+4. **Categories** – CFR by sub-brand form, top short sub-brands and SKUs, P&G no-allocation flag
+5. **Loss reasons** – units lost by reason per channel, owner tagged **P&G (blue)** or **VTC (orange)**
+6. **Open PO expiry** – open POs by time to expiry (expired, < 24 h, < 48 h, < 72 h)
+7. **Hub trucks** – truck loading status by dock
 
-## Features
-- Toggle **Account wise / Channel wise** (or press `A` / `C`), month picker, 3/6/12-month window
-- KPI tiles: Grand total, top account / channel, accounts ≥ 92%, MoM growth, focus alert
-- Status: **ON TRACK ≥ 92%**, **WATCH 85–91%**, **ALERT < 85%**
-- MoM trend chart (click any row to focus it), sparklines and MoM change badges
-- Reasons for short PO fulfilment (grouped by points of gap) + shortfall detail with "months below target" streak
-- **Upload** monthly Excel/CSV (button or drag & drop) – parsed in the browser, nothing leaves the PC
-- **TV rotate** mode (switches views every 20 s) – or open `?tv=1`; fullscreen button
+Open `?tv=1` for kiosk mode; `?page=customers&month=2026-11` to deep-link. Arrow keys switch pages, `t` toggles TV mode.
 
-## Monthly update
-1. Click **Template → Excel template**, fill one row per account (Month, Name, Channel, Fulfilment_Pct or PO_Qty + Fulfilled_Qty, Short_Reason).
-2. Click **Upload data**. Uploaded months replace the same months on screen and are saved in that browser.
-3. To publish for **every screen**, export via **Template → Export current data** and save it as CSV over `data/sambc.csv` in this repo (or edit `data/sambc.csv` directly on GitHub). The 🗑 button discards local uploads and reloads the published file.
+## Daily update
+1. **Template → Upload template (.xlsx)**. Fill `PO_Lines` (one row per PO line, brief fields), optionally `Customer_Summary` (customer-level SAMBC for older months) and `Trucks`.
+2. **Upload**. Every sheet in the workbook is detected automatically. PO lines replace that month; uploads are kept in that browser.
+3. To publish to every screen: **Template → Export current data**, then commit the file as `data/seed.json`. Published data auto-refreshes every 15 min.
 
-Channel and Grand Total figures are calculated automatically (PO-weighted when PO quantities are given, otherwise a simple average) unless you add `Level = Channel` / `Total` rows to override them.
+Reason codes follow a fixed list (see `Reason_Codes` sheet); common misspellings such as "Dimnad Spike" are mapped automatically.
 
-Pure static HTML/JS – Chart.js and SheetJS are vendored in `assets/`.
+Seed data: Nov-26 = actuals from the developer brief; Oct-26 / Dec-26 and trucks are samples.
+
+Static HTML/JS (Chart.js + SheetJS vendored in `assets/`). Phase 2: Supabase database, Vercel hosting and staff login.

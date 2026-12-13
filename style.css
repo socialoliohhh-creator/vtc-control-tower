@@ -149,3 +149,51 @@ table.short th:nth-child(5){text-align:left}
 @media (max-width:640px){.kpis{grid-template-columns:1fr}.hdr{flex-direction:column;gap:12px}.hdr-right{text-align:left}
   .toolbar,main,.hdr{padding-left:14px;padding-right:14px}}
 body.tv .toolbar{opacity:.15;transition:opacity .3s} body.tv .toolbar:hover{opacity:1}
+
+/* ===== v2: command center ===== */
+:root{--pg:#3d8bfd;--pg-bg:rgba(61,139,253,.18)}
+.tabs{position:relative;display:flex;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;gap:2px}
+.tabs button{position:relative;z-index:1;background:none;border:0;color:var(--mut);font-weight:700;font-size:13px;padding:8px 13px;cursor:pointer;border-radius:9px;transition:color .3s;white-space:nowrap}
+.tabs button.active{color:#fff}
+.tab-ind{position:absolute;border-radius:9px;background:linear-gradient(135deg,var(--org),var(--org2));box-shadow:0 4px 16px rgba(255,122,26,.4);
+  transition:all .45s cubic-bezier(.65,0,.35,1);top:4px;left:4px;height:0}
+.filter-bar{padding:0 32px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;min-height:0}
+.filter-bar:empty{display:none}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,122,26,.15);border:1px solid var(--org);color:var(--org2);
+  padding:5px 12px;border-radius:20px;font-size:13px;font-weight:700;cursor:pointer;animation:fadeUp .3s}
+.chip:hover{background:rgba(255,122,26,.3)}
+.kpis.k5{grid-template-columns:repeat(5,1fr)} .kpis.k3{grid-template-columns:repeat(3,1fr)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.hb{display:flex;flex-direction:column;gap:13px}
+.hb-row{opacity:0;animation:fadeUp .5s forwards;cursor:default}
+.hb-row.click{cursor:pointer} .hb-row.click:hover .hb-top b{color:var(--org2)}
+.hb-top{display:flex;justify-content:space-between;gap:10px;font-size:15px;margin-bottom:6px}
+.hb-top span{color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hb-top span strong{color:var(--txt)}
+.hb-bar{height:12px;background:rgba(255,255,255,.07);border-radius:6px;overflow:hidden;position:relative}
+.hb-bar i{display:block;height:100%;width:0;border-radius:6px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.hb-bar .tgt{position:absolute;top:-3px;bottom:-3px;width:2px;background:#4fd69c;box-shadow:0 0 6px #4fd69c}
+.own-pg{background:linear-gradient(90deg,#2f6fd6,var(--pg))!important} .own-vtc{background:linear-gradient(90deg,var(--org),var(--org2))!important}
+.own-tag{font-size:10px;font-weight:800;padding:2px 6px;border-radius:4px;margin-left:6px;vertical-align:middle}
+.own-tag.pg{background:var(--pg-bg);color:#8cbcff} .own-tag.vtc{background:rgba(255,122,26,.18);color:var(--org2)}
+.sub-total{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line);font-size:13px;color:#8cbcff;font-weight:700}
+.col-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.col-head h3{font-size:16px;font-weight:800;letter-spacing:.5px} .col-head span{color:var(--alert);font-weight:800}
+.badge.blue{background:var(--pg);color:#fff} .badge.grey{background:#3a4a66;color:#dfe6f2}
+.sample-flag{font-size:11px;font-weight:700;color:var(--watch);border:1px solid rgba(242,194,48,.4);padding:2px 8px;border-radius:6px;margin-left:10px;vertical-align:middle}
+.ticker{display:flex;align-items:center;background:#0c1322;border-top:2px solid var(--org);overflow:hidden;height:40px;position:relative;z-index:1}
+.ticker.hide{display:none}
+.ticker-lbl{background:var(--org);color:#fff;font-weight:800;font-size:13px;padding:0 16px;height:100%;display:flex;align-items:center;letter-spacing:1px;white-space:nowrap;z-index:2}
+.ticker-track{flex:1;overflow:hidden;white-space:nowrap}
+.ticker-move{display:inline-block;padding-left:100%;animation:tick 40s linear infinite;font-size:15px}
+.ticker-move span{margin-right:48px} .ticker-move b{color:var(--org2)}
+@keyframes tick{to{transform:translateX(-100%)}}
+.rot-bar{position:fixed;left:0;bottom:0;height:3px;background:var(--org);width:0;z-index:5}
+.rot-bar.run{animation:rot linear forwards}
+@keyframes rot{to{width:100%}}
+td.num,th.num{text-align:right!important}
+.hrs{font-weight:800} .hrs.red{color:#ff8a80} .hrs.amb{color:var(--watch)} .hrs.over{color:var(--mut)}
+tr.dim{opacity:.45!important}
+@media (max-width:1300px){.kpis.k5{grid-template-columns:repeat(3,1fr)}.grid3{grid-template-columns:1fr}}
+@media (max-width:800px){.kpis.k5,.kpis.k3{grid-template-columns:1fr}.filter-bar{padding:0 14px}}
+.toolbar{z-index:10}

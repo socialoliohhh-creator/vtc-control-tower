@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>VTC Control Tower · SAMBC %</title>
+  <title>VTC Command Center · MR + E-com Fill Rate</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f1b2e'/><path d='M7 22 L16 8 L25 22 Z' fill='%23ff7a1a'/></svg>" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -12,10 +12,10 @@
 
   <header class="hdr">
     <div class="hdr-left">
-      <h1 id="pageTitle">ACCOUNT WISE MR &amp; E-COMMERCE SAMBC %</h1>
+      <h1 id="pageTitle">MR + E-COM COMMAND CENTER</h1>
       <div class="sub">
         <svg class="logo" viewBox="0 0 24 24"><path d="M3 18 L12 4 L21 18 Z" fill="none" stroke="#ff7a1a" stroke-width="2.4"/><path d="M7 18 L12 10 L17 18" fill="#ff7a1a"/></svg>
-        VTC CONTROL TOWER <span class="dot-sep">•</span> <span id="screenLabel">TV SCREEN 2</span>
+        VTC CONTROL TOWER <span class="dot-sep">•</span> <span id="pageNo">PAGE 1 OF 7</span>
       </div>
     </div>
     <div class="hdr-right">
@@ -25,80 +25,31 @@
   </header>
 
   <nav class="toolbar">
-    <div class="seg" id="viewToggle" role="tablist">
-      <span class="seg-ind"></span>
-      <button class="active" data-view="account" role="tab">Account wise</button>
-      <button data-view="channel" role="tab">Channel wise</button>
-    </div>
-
-    <label class="sel">Month
-      <select id="monthSel"></select>
-    </label>
-    <label class="sel">Months shown
-      <select id="spanSel">
-        <option value="3" selected>3</option>
-        <option value="6">6</option>
-        <option value="12">12</option>
-      </select>
-    </label>
-
+    <div class="tabs" id="tabs"><span class="tab-ind"></span></div>
     <div class="tb-spacer"></div>
-
-    <button class="btn primary" id="uploadBtn" title="Upload monthly Excel / CSV">
-      <svg viewBox="0 0 24 24"><path d="M12 16V4m0 0-5 5m5-5 5 5M4 20h16"/></svg>Upload data
+    <label class="sel">Month <select id="monthSel"></select></label>
+    <button class="btn primary" id="uploadBtn" title="Upload daily PO tracker / summary / truck sheet (Excel or CSV)">
+      <svg viewBox="0 0 24 24"><path d="M12 16V4m0 0-5 5m5-5 5 5M4 20h16"/></svg>Upload
     </button>
     <input type="file" id="fileInput" accept=".xlsx,.xls,.csv" hidden />
     <div class="dd">
       <button class="btn" id="tplBtn"><svg viewBox="0 0 24 24"><path d="M12 4v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Template</button>
       <div class="dd-menu" id="tplMenu">
-        <button data-tpl="xlsx">Excel template (.xlsx)</button>
-        <button data-tpl="csv">CSV template (.csv)</button>
-        <button data-tpl="export">Export current data (.xlsx)</button>
+        <button data-tpl="xlsx">Upload template (.xlsx)</button>
+        <button data-tpl="export">Export current data (.json)</button>
       </div>
     </div>
-    <button class="btn" id="rotateBtn" title="Auto-switch Account / Channel every 20s (TV mode)"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg>TV rotate</button>
+    <button class="btn" id="rotateBtn" title="Rotate pages every 30 s (TV mode)"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg>TV mode</button>
     <button class="btn icon" id="fsBtn" title="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-    <button class="btn icon" id="resetBtn" title="Discard uploaded data and reload published data"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
+    <button class="btn icon" id="resetBtn" title="Discard uploads on this browser and reload published data"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
   </nav>
 
-  <main id="main">
-    <section class="kpis" id="kpis"></section>
+  <div class="filter-bar" id="filterBar"></div>
+  <main id="main"></main>
 
-    <section class="card table-card">
-      <div class="card-head">
-        <h2 id="tableTitle">ACCOUNT WISE MR - ECOME SAMBC %</h2>
-        <div class="legend">
-          <span class="badge on">ON TRACK</span><small>≥ 92%</small>
-          <span class="badge watch">WATCH</span><small>85 – 91%</small>
-          <span class="badge alert">ALERT</span><small>&lt; 85%</small>
-        </div>
-      </div>
-      <div class="tbl-wrap"><table id="tbl"></table></div>
-    </section>
-
-    <section class="grid2">
-      <div class="card">
-        <div class="card-head">
-          <h2>MoM TREND <span class="muted" id="trendSub"></span></h2>
-          <small class="muted">Click a row to focus it</small>
-        </div>
-        <div class="chart-box"><canvas id="trendChart"></canvas></div>
-      </div>
-      <div class="card">
-        <div class="card-head">
-          <h2>REASONS FOR SHORT PO FULFILMENT <span class="muted" id="reasonSub"></span></h2>
-        </div>
-        <div class="reasons" id="reasons"></div>
-      </div>
-    </section>
-
-    <section class="card">
-      <div class="card-head"><h2>SHORTFALL DETAIL <span class="muted" id="shortSub"></span></h2></div>
-      <div class="tbl-wrap"><table id="shortTbl" class="short"></table></div>
-    </section>
-  </main>
-
-  <footer class="ftr" id="footer">VTC DADRI CONTROL TOWER • LIVE PERFORMANCE DASHBOARD</footer>
+  <div class="ticker" id="ticker"><div class="ticker-lbl">EXPIRING NEXT</div><div class="ticker-track"><div class="ticker-move" id="tickerMove"></div></div></div>
+  <footer class="ftr" id="footer">VTC DADRI CONTROL TOWER</footer>
+  <div class="rot-bar" id="rotBar"></div>
 
   <div class="toast" id="toast"></div>
   <div class="drop" id="drop"><div>Drop Excel / CSV to upload</div></div>
